@@ -22,6 +22,10 @@ Highlights validation status, review-required samples, and data quality indicato
 
 ![Groundwater Insights](PowerBI/Screenshots/03_Groundwater_Insights.png)
 
+### Project Architecture
+
+![AquaWatch Project Architecture](PowerBI/Screenshots/04_Project_Architecture.png)
+
 ## Project Overview
 
 The platform analyzes groundwater monitoring records to provide insights into:
