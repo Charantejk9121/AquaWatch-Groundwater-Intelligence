@@ -118,6 +118,32 @@ AquaWatch/
 ```
 
 ## Key Project Highlights
+## Key Business Insights
+
+The following findings were derived using SQL queries on the AquaWatch analytical database.
+
+### 1. State-wise Monitoring Coverage
+
+- Madhya Pradesh recorded the highest number of groundwater samples (19,230).
+- Maharashtra ranked second with 18,249 samples.
+- Odisha ranked third with 15,400 samples.
+- The top 10 states contributed 127,235 samples, approximately 72.86% of the dataset's state-matched samples.
+
+### 2. Groundwater Parameter Measurement Coverage
+
+- Electrical Conductivity had the highest measurement availability, covering 173,029 samples (99.08%).
+- pH measurements were available for 162,729 samples (93.18%).
+- Chloride measurements covered 162,034 samples (92.78%).
+- Carbonate had 120,229 measurements (68.85%) among the 10 most frequently measured parameters.
+
+### 3. Historical Monitoring Trends
+
+- 2016 recorded the highest annual sample count, with 10,650 samples.
+- Recorded samples increased by 43.84% between 2015 and 2016.
+- Annual sample counts varied across the historical period.
+- The very low counts in 2024 and 2025 require further investigation because recent-year data may be incomplete.
+
+*Note: These insights describe the available dataset and its recorded monitoring coverage. They should not be interpreted as direct measurements of national groundwater quality or actual monitoring activity without further validation.*
 
 - Built an end-to-end groundwater analytics workflow.
 - Processed and analyzed large-scale historical groundwater datasets.
