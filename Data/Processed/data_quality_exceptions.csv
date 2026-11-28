@@ -1,0 +1,7 @@
+﻿Station,State,District,Data Acquisition Time,SourceFile,Parameter,OriginalValue,Issue
+Dharapuram2,Tamil Nadu,Erode,25-05-2001 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Potential of Hydrogen (pH),7.147.44,Non-numeric value
+Ramanathapuram2,Tamil Nadu,Ramanathapuram,25-05-2003 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Potential of Hydrogen (pH),7.47.75,Non-numeric value
+Ramanathapuram2,Tamil Nadu,Ramanathapuram,25-05-2016 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Potential of Hydrogen (pH),7.277.4,Non-numeric value
+Ramanathapuram2,Tamil Nadu,Ramanathapuram,25-05-2017 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Potential of Hydrogen (pH),7.597.61,Non-numeric value
+Dharapuram2,Tamil Nadu,Erode,25-05-2001 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Total Alkalinity (mg/L as CaCO3),290.2575.4,Non-numeric value
+Ramanathapuram2,Tamil Nadu,Ramanathapuram,25-05-2017 00:00,gwq_chemical_parameter_manual_cgwb_tn_1961_2025.csv,Iron(mg/L),0.030.05,Non-numeric value

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQL Server local database files
+*.mdf
+*.ldf
+*.bak
+
+# Power BI temporary files
+*.tmp
