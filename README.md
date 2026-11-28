@@ -118,6 +118,14 @@ AquaWatch/
 ```
 
 ## Key Project Highlights
+
+- Built an end-to-end groundwater analytics workflow.
+- Processed and analyzed large-scale historical groundwater datasets.
+- Designed a relational data model using SQL Server.
+- Developed interactive Power BI dashboards with DAX measures.
+- Performed SQL-based data validation and analytical queries.
+- Visualized state-level monitoring coverage and groundwater quality indicators.
+  
 ## Key Business Insights
 
 The following findings were derived using SQL queries on the AquaWatch analytical database.
@@ -144,13 +152,6 @@ The following findings were derived using SQL queries on the AquaWatch analytica
 - The very low counts in 2024 and 2025 require further investigation because recent-year data may be incomplete.
 
 *Note: These insights describe the available dataset and its recorded monitoring coverage. They should not be interpreted as direct measurements of national groundwater quality or actual monitoring activity without further validation.*
-
-- Built an end-to-end groundwater analytics workflow.
-- Processed and analyzed large-scale historical groundwater datasets.
-- Designed a relational data model using SQL Server.
-- Developed interactive Power BI dashboards with DAX measures.
-- Performed SQL-based data validation and analytical queries.
-- Visualized state-level monitoring coverage and groundwater quality indicators.
 
 ## Important Note
 
